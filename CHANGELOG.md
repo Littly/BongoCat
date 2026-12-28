@@ -5,6 +5,7 @@
 ### 🐛 Bug Fixes
 
 - Prevented temporary macOS rendering errors during sleep and wake transitions from leaving the model window frozen.
+- Fixed imported keyboard models ignoring keys whose artwork belongs to the other hand.
 
 ## 2.4.1 - 2026-10-28
 
